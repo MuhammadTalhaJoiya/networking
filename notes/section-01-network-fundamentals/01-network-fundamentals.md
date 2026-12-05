@@ -32,8 +32,5 @@ A network is a group of devices (computers, phones, printers, servers) connected
 - **Client-server:** clients request services from a central server (web servers, file servers).
 - **Peer-to-peer:** every device can act as both client and server.
 
-## What confused me / questions
-- 
-
 ## One-line summary
 A network connects devices through media and intermediary devices so they can share data using common rules (protocols).
