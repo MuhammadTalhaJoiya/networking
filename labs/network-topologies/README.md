@@ -2,6 +2,9 @@
 
 **Date:** 2026-12-10
 
+## Files
+- `topology-lab.pkt`: the Packet Tracer file with these topologies.
+
 ## Goal
 Build the basic network topologies in Packet Tracer and check that devices can reach each other with ping.
 
