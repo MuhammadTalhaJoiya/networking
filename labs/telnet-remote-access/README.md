@@ -54,4 +54,5 @@ write
 - `enable` asks for the password only when going from user mode (`>`) to privileged mode (`#`).
 
 ## Files
-- The Packet Tracer file and screenshots are still to be added.
+- `telnet-lab.pkt`: the Packet Tracer lab file. Open it in Cisco Packet Tracer to see the topology and configuration.
+- Screenshots are still to be added.
